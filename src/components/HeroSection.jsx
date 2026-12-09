@@ -65,7 +65,7 @@ const HeroSection = () => {
     <>
       {/* === PC Version === */}
       <section
-        className={`hidden md:flex relative items-center justify-center bg-white px-1 overflow-hidden h-[60vh] ${
+        className={`hidden md:flex relative items-center justify-center bg-white px-1 overflow-hidden h-[42vh] min-h-[280px] max-h-[440px] ${
           showIntro ? "pt-20" : "pt-4"
         }`}
       >
@@ -109,11 +109,11 @@ const HeroSection = () => {
               </button>
             </div>
           ) : (
-            <div className="relative w-full h-full rounded-xl shadow-xl overflow-hidden transition-all duration-1000 mx-auto">
+            <div className="relative w-full h-full max-w-6xl rounded-xl shadow-xl overflow-hidden transition-all duration-1000 mx-auto">
               <img
                 src={slides[slideIndex]}
                 alt={`Slide ${slideIndex + 1}`}
-                className="w-full h-full object-cover transition-all duration-1000 ease-in-out"
+                className="w-full h-full object-contain transition-all duration-1000 ease-in-out"
               />
               <button
                 onClick={prevSlide}
@@ -168,11 +168,11 @@ const HeroSection = () => {
         ) : (
           <>
             {/* Gambar seperti w-60 img-fluid Bootstrap */}
-            <div className="relative w-full">
+            <div className="relative mx-auto w-[90%] sm:w-[78%] max-w-4xl h-[32vh] min-h-[190px] max-h-[300px]">
               <img
                 src={slides[slideIndex]}
                 alt={`Slide ${slideIndex + 1}`}
-                className="block mx-auto w-[100%] sm:w-[85%] max-w-full h-auto shadow"
+                className="block mx-auto w-full h-full object-contain shadow"
               />
               <button
                 onClick={prevSlide}
